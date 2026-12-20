@@ -1,13 +1,14 @@
-"""One Line: The Funniest Excuse for Calling in Sick (v1 draft).
+"""One Line: The Funniest Excuse for Calling in Sick.
 
-Draft from the free-model round; v2 tightens it below.
+Final (v2): cut the draft's trailing clause so the diary reveal lands
+last; deadpan boss-ready voice, 118 of 160 characters.
 """
 
 import os
 
 TEXT = (
-    "I can't come in today because my emotional support pigeon locked me "
-    "in the bathroom and is currently reading my diary to the neighborhood."
+    "I can't come in today; my emotional-support pigeon locked me in the "
+    "bathroom and is reading my diary to the neighbors."
 )
 
 LIMIT = 160
